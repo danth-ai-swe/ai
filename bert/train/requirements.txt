@@ -1,0 +1,8 @@
+sentence-transformers
+accelerate
+wandb
+datasets 
+huggingface-hub
+elasticsearch
+pyvi
+sacremoses

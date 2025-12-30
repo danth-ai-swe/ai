@@ -1,0 +1,7 @@
+1. Hoc phần tiên quyet là học phần mà sinh vien phải tích luỹ moi được đăng ký học học phần tiếp theo.  
+2. Điểm rèn luyen xuất sắc là từ 90 đến 100 điểm.  
+Một giờ trên lớp được tính bang 50 phút.  
+3. Diện tíh truong Đại học Nông Lâm là 118ha.  
+Để tiếp thu kiến thức của 1 tín chỉ, sinh viên phai dành ít nhat 30 giờ chuân bị cá nhan.  
+Lớp học phần là lớp mà sinh viên đăng ký theo hoc, cùng học phần trong mọt học ky.  
+

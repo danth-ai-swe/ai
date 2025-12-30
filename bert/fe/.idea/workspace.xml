@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="333f2adc-1359-428c-a010-62df8eef032b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../be/resource/prompt/greet_user.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/resource/prompt/prompt.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/resource/vietnamese-stopwords.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/dao/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/dao/auth_dao.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/dao/impl/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/dtos/chunk_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/huggingface/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/huggingface/classification.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/huggingface/extract_keyword.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/huggingface/feature_extract.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/huggingface/sentence_similarity.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/huggingface/text_classification.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/huggingface/text_ranking.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/searching.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/embedding.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/kokoro_output_0.rttm" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/kokoro_output_0.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/kokoro_output_1.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_arxiv.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_human.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_json.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_llmgua_compressor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_nlatk.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_onic.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_openclip.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_pandas.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_playright.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_pubmed.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_pythonrepl.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_request.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_rerank.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_scholar.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_umap.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_wiki.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_yahoofinance.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/main_youtube.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/reco_speech/main_whisper.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/reco_speech/merge.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/reco_speech/pyannote.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/reco_speech/test.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/reco_speech/test2.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tools/translator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/.gitmodules" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/check_vocab_pretrained.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/convert_sr.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/extend_embedding_pretrained.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/fine_tuning.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/infer.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/prepare_metadata.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/pyproject.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/ref.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/ref2.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/api.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/configs/E2TTS_Base.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/configs/E2TTS_Small.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/configs/F5TTS_Base.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/configs/F5TTS_Small.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/configs/F5TTS_v1_Base.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/eval/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/eval/ecapa_tdnn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/eval/eval_infer_batch.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/eval/eval_infer_batch.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/eval/eval_librispeech_test_clean.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/eval/eval_seedtts_testset.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/eval/eval_utmos.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/eval/utils_eval.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/infer/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/infer/SHARED.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/infer/examples/basic/basic.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/infer/examples/basic/basic_ref_en.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/infer/examples/basic/basic_ref_zh.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/infer/examples/multi/country.flac" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/infer/examples/multi/main.flac" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/infer/examples/multi/story.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/infer/examples/multi/story.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/infer/examples/multi/town.flac" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/infer/examples/vocab.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/infer/infer_cli.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/infer/infer_gradio.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/infer/speech_edit.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/infer/utils_infer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/model/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/model/backbones/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/model/backbones/dit.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/model/backbones/mmdit.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/model/backbones/unett.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/model/cfm.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/model/dataset.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/model/modules.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/model/trainer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/model/utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/scripts/count_max_epoch.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/scripts/count_params_gflops.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/socket_client.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/socket_server.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/train/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/train/datasets/prepare_csv_wavs.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/train/datasets/prepare_emilia.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/train/datasets/prepare_libritts.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/train/datasets/prepare_ljspeech.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/train/datasets/prepare_wenetspeech4tts.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/train/finetune_cli.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/train/finetune_gradio.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/src/f5_tts/train/train.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/tests/f5-tts.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/F5-TTS-Vietnamese/tests/infer_cli_basic.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/model_500000.pt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/output.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/ref.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/ref2.wav" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/model_funtion/tts_vi/vocab.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/models_mongo/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/rag_sys/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/rag_sys/chunking_semantic.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../be/src/services/impl/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/../be/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/Dockerfile2" beforeDir="false" afterPath="$PROJECT_DIR$/../be/Dockerfile2" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/../be/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../be/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/config/app_config.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/config/app_config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/controllers/auth_controller.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/controllers/auth_controller.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/controllers/bot_controller.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/controllers/bot_controller.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/controllers/knowledge_controller.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/controllers/knowledge_controller.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/controllers/query_controller.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/controllers/query_controller.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/controllers/user_controller.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/controllers/user_controller.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/db_vector/chat_model.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/db_vector/chat_model.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/db_vector/utils.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/rag_sys/db_vector_utils.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/db_vector/weaviate_rag_non_tenant.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/db_vector/weaviate_rag_non_tenant.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/dtos/schema_in/query.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/dtos/schema_in/query.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/dtos/schema_in/user.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/dtos/schema_in/user.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/dtos/schema_out/query.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/dtos/schema_out/query.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/models/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/output/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/models/all_models.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/models_mongo/all_models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/security.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/security.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/services/auth_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/services/auth_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/services/bot_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/services/bot_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/services/chat_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/services/chat_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/services/knowledge_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/services/knowledge_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/services/query_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/services/query_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/services/user_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/services/user_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/utils/app_util.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/utils/app_util.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../be/src/utils/minio_util.py" beforeDir="false" afterPath="$PROJECT_DIR$/../be/src/utils/minio_util.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/HomeWelcome/HomeWelcome.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/HomeWelcome/HomeWelcome.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="31Hk9BNNyGoAyBXimNykLuARpX2" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/huudan/Development/chatbot.com/fe&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Users/huudan/Applications/WebStorm.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-e03c56caf84a-JavaScript-WS-252.23892.411" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="333f2adc-1359-428c-a010-62df8eef032b" name="Changes" comment="" />
+      <created>1755188232396</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755188232396</updated>
+      <workItem from="1755188233969" duration="4778000" />
+      <workItem from="1755319816871" duration="32000" />
+      <workItem from="1755363363752" duration="1000" />
+      <workItem from="1757211670596" duration="86000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

@@ -1,0 +1,2 @@
+epoch,steps,cosine_pearson,cosine_spearman,euclidean_pearson,euclidean_spearman,manhattan_pearson,manhattan_spearman,dot_pearson,dot_spearman
+-1,-1,0.8307039415193196,0.8262272259714232,0.8194064289017833,0.8287757106895045,0.8175698944963324,0.82615192660724,0.814129877212474,0.8119982056454478
